@@ -1,1 +1,1 @@
-© Develop from Team D
+© Development from Team D
