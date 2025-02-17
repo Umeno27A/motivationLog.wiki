@@ -1,1 +1,1 @@
-ｋｋ
+© Develop from Team D
