@@ -1,4 +1,8 @@
 オルターブース ハッカソン チームDのWikiです！
 
-開発概要は「Development Overview」
-開発手順書は「Development Procedures」のページに記載されています。
+詳細は以下のページに記載されています。
+
+開発概要「Development Overview」https://github.com/Umeno27A/motivationLog/wiki/Development-Overview
+
+開発手順書「Development Procedures」https://github.com/Umeno27A/motivationLog/wiki/Development-Procedures
+
